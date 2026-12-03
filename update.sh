@@ -23,3 +23,4 @@ printf " done.\n"
 
 #~ git commit events.ics events.csv index.html -m "update ${s}"
 #~ git log
+./lnurlp.sh -u .well-known/lnurlp/spenden

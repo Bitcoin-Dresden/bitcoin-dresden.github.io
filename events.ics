@@ -6,20 +6,13 @@ DESCRIPTION:Bitcoin Stammtisch Dresden\; Adresse: Fährgarten Johannstadt\, Kät
 LOCATION:Fährgarten Johannstadt\, Käthe-Kollwitz-Ufer 23b\, 01307 Dresden
 DTSTART:20261210T180000Z
 SUMMARY:Bitcoin Stammtisch Dresden
-UID:c2a2289d-c13d-4a54-ae91-f9a5c58b9ed5@c2a2.org
+UID:1eca2921-1a03-4f88-ad0c-f610396bd3e9@1eca.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Bitcoin Stammtisch Dresden\; Umverteilung+2nd Layer ex LN (https://hedgedoc.c3d2.de/20261126-bitcoin-dresden)\; Adresse: HQ\, /proc\, Zentralwerk\, Riesaer Straße 32\, 01127 Dresden (Website zur Location: https://c3d2.de/)\; Bitcoin Dresden Website: https://bitcoin-dresden.de/
-LOCATION:HQ\, /proc\, Zentralwerk\, Riesaer Straße 32\, 01127 Dresden
-DTSTART:20261126T183000Z
-SUMMARY:Umverteilung+2nd Layer ex LN
-UID:c7027021-89bb-48b4-b732-af91cac66608@c702.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Bitcoin Stammtisch Dresden\; Adresse: LaVie Coffee\, Wallstraße 11\, 01067 Dresden (Website zur Location: https://laviecoffee.de/)\; Bitcoin Dresden Website: https://bitcoin-dresden.de/
-LOCATION:LaVie Coffee\, Wallstraße 11\, 01067 Dresden
-DTSTART:20261111T163000Z
+DESCRIPTION:Bitcoin Stammtisch Dresden\; Adresse: Fährgarten Johannstadt\, Käthe-Kollwitz-Ufer 23b\, 01307 Dresden (Website zur Location: https://www.faehrgarten.de/)\; Bitcoin Dresden Website: https://bitcoin-dresden.de/
+LOCATION:Fährgarten Johannstadt\, Käthe-Kollwitz-Ufer 23b\, 01307 Dresden
+DTSTART:20261221T180000Z
 SUMMARY:Bitcoin Stammtisch Dresden
-UID:727dadad-f6af-4848-95b2-bd683e2bb9fe@727d.org
+UID:f2a8026f-1eb5-4851-b33f-e95aa1d09267@f2a8.org
 END:VEVENT
 END:VCALENDAR
